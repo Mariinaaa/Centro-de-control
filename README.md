@@ -158,12 +158,3 @@ Prefijo `ccf_`: `http_requests_total`, `http_request_seconds`, `upstream_request
 `trains_delayed`, `network_delayed_percent`, `active_anomalies`, `agent_requests_total`,
 `llm_tokens_total`.
 
-## Limitaciones
-
-- Datos de una fuente no oficial y sin garantías de disponibilidad; la API aplica cuotas.
-- El histórico está en SQLite local; no es apto para carga alta.
-- Los procedimientos son ilustrativos. La recuperación es léxica (TF-IDF), no semántica.
-- Sin clave LLM, las respuestas se generan con reglas a partir de los datos y documentos.
-- Con modelos pequeños (p. ej. `llama3.2:1b` en CPU) la elección de herramientas puede fallar; en ese caso
-  se usa el plan por reglas (expresiones regulares en `app/agents/rail_agent.py`).
-- Con un modelo pequeño en CPU (p. ej. `llama3.2:1b`), una llamada puede tardar decenas de segundos.
